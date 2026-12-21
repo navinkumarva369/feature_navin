@@ -1,0 +1,30 @@
+{
+  "name": "automationexercise-playwright",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript end-to-end test package for https://automationexercise.com/ (6 standalone test suites)",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:01": "playwright test tests/01-user-registration.spec.ts",
+    "test:02": "playwright test tests/02-authentication.spec.ts",
+    "test:03": "playwright test tests/03-product-search.spec.ts",
+    "test:04": "playwright test tests/04-shopping-cart.spec.ts",
+    "test:05": "playwright test tests/05-checkout.spec.ts",
+    "test:06": "playwright test tests/06-account-management.spec.ts",
+    "test:01:headed": "playwright test tests/01-user-registration.spec.ts --headed",
+    "test:02:headed": "playwright test tests/02-authentication.spec.ts --headed",
+    "test:03:headed": "playwright test tests/03-product-search.spec.ts --headed",
+    "test:04:headed": "playwright test tests/04-shopping-cart.spec.ts --headed",
+    "test:05:headed": "playwright test tests/05-checkout.spec.ts --headed",
+    "test:06:headed": "playwright test tests/06-account-management.spec.ts --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
