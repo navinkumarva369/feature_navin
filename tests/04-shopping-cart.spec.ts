@@ -6,6 +6,7 @@ const AD_DOMAIN_PATTERN =
 async function blockAds(page: Page): Promise<void> {
   await page.route(AD_DOMAIN_PATTERN, (route) => route.abort());
 }
+//Update by Navin on Dec 21
 
 test.describe('4. Shopping Cart: Select product -> Add to cart -> Update quantity', () => {
   test.beforeEach(async ({ page }) => {
